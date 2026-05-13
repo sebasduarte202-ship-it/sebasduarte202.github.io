@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para mi cielo ❤️</title>
+  <meta name="description" content="Una dedicatoria especial, inspirada en Sartre." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== ESCENA DE FLORES ===== -->
+  <section id="scene" aria-label="Jardín animado de rosas y tulipanes">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <canvas id="garden" aria-hidden="true"></canvas>
+    <div id="title-overlay" aria-hidden="true">
+      <span class="overlay-small">Para</span>
+      <span class="overlay-large">mi cielo</span>
+      <span class="overlay-heart">❤</span>
+    </div>
+  </section>
+
+  <!-- ===== SECCIÓN DEL POEMA ===== -->
+  <main id="poem-section">
+
+    <div class="poem-header">
+      <p class="sartre-epigraph" id="sq">
+        "La existencia precede a la esencia"<br>
+        <em>— Jean-Paul Sartre, El ser y la nada (1943)</em>
+      </p>
+    </div>
+
+    <div class="poem-title-block">
+      <p class="poem-label" id="pt">Para mi cielo</p>
+      <h1 class="poem-heading" id="ps">Elegida</h1>
+    </div>
+
+    <article class="poem-body" aria-label="Poema inspirado en Sartre">
+
+      <div class="stanza" id="s1">
+        <p>Sartre decía que primero existimos,<br>
+        que llegamos al mundo sin destino escrito,<br>
+        <em>y que somos lo que elegimos ser.</em></p>
+      </div>
+
+      <div class="divider" id="d1" aria-hidden="true"><span></span></div>
+
+      <div class="stanza" id="s2">
+        <p>Yo elegí buscarte entre la multitud,<br>
+        elegí pronunciar tu nombre en silencio,<br>
+        <em>elegí que mi libertad tuviera tu forma.</em></p>
+      </div>
+
+      <div class="stanza" id="s3">
+        <p>Porque no hay esencia predestinada<br>
+        que me haya traído hasta ti —<br>
+        <em>soy yo, con toda mi conciencia,</em><br>
+        quien te elige cada mañana.</p>
+      </div>
+
+      <div class="divider" id="d2" aria-hidden="true"><span></span></div>
+
+      <div class="stanza" id="s4">
+        <p>Como estas flores que crecen<br>
+        pétalo a pétalo, sin prisa,<br>
+        <em>así te construyo en mi existencia:</em><br>
+        decisión a decisión,<br>
+        día a día,<br>
+        vida a vida.</p>
+      </div>
+
+      <div class="stanza" id="s5">
+        <p>El ser y la nada —<br>
+        decía él que entre ambos vivimos.<br>
+        <em>Pero contigo, mi cielo,</em><br>
+        todo el ser del mundo<br>
+        cabe en un solo abrazo tuyo.</p>
+      </div>
+
+      <div class="divider" id="d3" aria-hidden="true"><span></span></div>
+
+      <div class="stanza" id="s6">
+        <p><em>No te amo porque tenga que amarte.</em><br>
+        Te amo porque cada vez<br>
+        que elijo libremente,<br>
+        te elijo a ti.</p>
+      </div>
+
+    </article>
+
+    <footer class="poem-footer" id="cit">
+      <p>Inspirado en Jean-Paul Sartre &nbsp;·&nbsp; <em>El ser y la nada</em> (1943)</p>
+      <p class="footer-quote">"El hombre es lo que él hace de sí mismo."</p>
+    </footer>
+
+  </main>
+
+  <script src="js/stars.js"></script>
+  <script src="js/flowers.js"></script>
+  <script src="js/poem.js"></script>
+</body>
+</html>
